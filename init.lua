@@ -670,11 +670,11 @@ require("lazy").setup({
       formatters = {
         ruff_fix = {
           command = "uv",
-          args = { "run", "ruff", "check", "--fix", "--stdin-filename", "$FILENAME", "-" },
+          args = { "run", "--extra", "dev", "ruff", "check", "--fix", "--stdin-filename", "$FILENAME", "-" },
         },
         ruff_format = {
           command = "uv",
-          args = { "run", "ruff", "format", "--stdin-filename", "$FILENAME", "-" },
+          args = { "run", "--extra", "dev", "ruff", "format", "--stdin-filename", "$FILENAME", "-" },
         },
       },
     },
